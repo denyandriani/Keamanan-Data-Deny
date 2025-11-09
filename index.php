@@ -32,17 +32,19 @@ function build_href($folder, $meta_item = []) {
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
     :root {
-      --primary: #4fc3f7;        /* biru muda */
-      --primary-dark: #0288d1;   /* biru gelap */
-      --bg: linear-gradient(135deg, #e0f7fa, #b2ebf2); /* background biru muda */
+      --primary: #66bb6a;        /* hijau lembut */
+      --primary-dark: #388e3c;   /* hijau tua */
+      --bg: linear-gradient(135deg, #e8f5e9, #c8e6c9); /* latar belakang hijau muda */
       --card-bg: #ffffff;
     }
+
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
       font-family: 'Poppins', sans-serif;
     }
+
     body {
       background: var(--bg);
       color: #333;
@@ -50,6 +52,7 @@ function build_href($folder, $meta_item = []) {
       flex-direction: column;
       min-height: 100vh;
     }
+
     header {
       text-align: center;
       padding: 50px 20px;
@@ -57,25 +60,30 @@ function build_href($folder, $meta_item = []) {
       backdrop-filter: blur(8px);
       border-bottom: 1px solid rgba(0,0,0,0.1);
     }
+
     header img {
       width: 90px;
       animation: float 3s ease-in-out infinite;
     }
+
     @keyframes float {
       0%, 100% { transform: translateY(0); }
       50% { transform: translateY(-10px); }
     }
+
     header h1 {
       font-size: 2rem;
       font-weight: 600;
       margin-top: 15px;
-      color: #01579b;
+      color: var(--primary-dark);
     }
+
     header p {
       font-size: 1rem;
       opacity: 0.8;
-      color: #0277bd;
+      color: #2e7d32;
     }
+
     main {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -83,6 +91,7 @@ function build_href($folder, $meta_item = []) {
       padding: 50px;
       flex: 1;
     }
+
     .card {
       background: var(--card-bg);
       color: #333;
@@ -92,18 +101,22 @@ function build_href($folder, $meta_item = []) {
       text-align: center;
       transition: all 0.3s ease;
     }
+
     .card:hover {
       transform: translateY(-10px);
-      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      box-shadow: 0 10px 25px rgba(56, 142, 60, 0.25);
     }
+
     .card h3 {
       color: var(--primary);
       margin-bottom: 10px;
     }
+
     .card p {
       margin-bottom: 20px;
       color: #555;
     }
+
     .btn {
       display: inline-block;
       padding: 10px 20px;
@@ -112,17 +125,27 @@ function build_href($folder, $meta_item = []) {
       border-radius: 25px;
       text-decoration: none;
       transition: background 0.3s ease, transform 0.2s ease;
+      font-weight: 500;
     }
+
     .btn:hover {
       background: var(--primary-dark);
       transform: scale(1.05);
     }
+
     footer {
       text-align: center;
       padding: 15px;
       background: rgba(255,255,255,0.3);
       font-size: 0.9rem;
-      color: #0277bd;
+      color: var(--primary-dark);
+    }
+
+    .notice {
+      grid-column: 1 / -1;
+      text-align: center;
+      font-size: 1.1rem;
+      color: #2e7d32;
     }
   </style>
 </head>
